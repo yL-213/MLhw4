@@ -1,0 +1,6 @@
+checkpoints/
+__pycache__/
+*.pth
+*.pyc
+reconstructed_results.txt
+.ipynb_checkpoints/
